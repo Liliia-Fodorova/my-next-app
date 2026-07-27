@@ -16,6 +16,9 @@
     "plugins": [
       {
         "name": "next"
+      },
+      {
+        "name": "typeskript-plugin-css-modules"
       }
     ],
     "paths": {
