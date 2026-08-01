@@ -12,13 +12,13 @@ const Header = () => {
                      <Link href='/'>Home</Link>
                     </li>
                     <li>
-                     <Link href='/Notes'>Notes</Link> 
+                     <Link href='/notes'>Notes</Link> 
                     </li>
                     <li>
-                     <Link href='/Profile'>Profile</Link> 
+                     <Link href='/profile'>Profile</Link> 
                     </li>
                     <li>
-                     <Link href='/About'>About</Link> 
+                     <Link href='/about'>About</Link> 
                     </li>
                 </ul>
             </nav>
